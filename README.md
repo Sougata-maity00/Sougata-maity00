@@ -21,6 +21,3 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sougata-maity00&show_icons=true&locale=en&layout=compact" alt="sougata-maity00" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sougata-maity00&show_icons=true&locale=en" alt="sougata-maity00" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sougata-maity00&" alt="sougata-maity00" /></p>
